@@ -1,0 +1,54 @@
+{
+  "name": "@lmx494/dsh-session-search",
+  "version": "0.3.1",
+  "description": "Cross-session body search for DeepSeek Harness: literal substring matching over every session log (Chinese single characters included), hits shown as session title + role + context snippet, and one click jumps to the session and highlights the matched line.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lmx494/dsh-session-search.git"
+  },
+  "homepage": "https://github.com/lmx494/dsh-session-search#readme",
+  "bugs": {
+    "url": "https://github.com/lmx494/dsh-session-search/issues"
+  },
+  "author": {
+    "name": "lmx494"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin",
+    "search",
+    "session",
+    "full-text"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "files": [
+    "lib/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
+}

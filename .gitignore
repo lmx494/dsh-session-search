@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.npmrc
+.DS_Store
+coverage/
