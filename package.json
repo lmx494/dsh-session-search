@@ -43,7 +43,7 @@
     "node": ">=22.15"
   },
   "scripts": {
-    "test": "node test/run.mjs"
+    "test": "node test/run.mjs && node test/gate.mjs"
   },
   "files": [
     "lib/",
