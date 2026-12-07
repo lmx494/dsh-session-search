@@ -42,7 +42,7 @@ DSH 自带的会话搜索后端是 `@deepseek-ai/dsh-session-query-sqlite`，FTS
 
 ```sh
 # 从 npm 装
-dsh plugin --profile web add @lmx494/dsh-session-search
+dsh plugin --profile web add @lmxzsa/dsh-session-search
 
 # 从源码装
 dsh plugin --profile web add github:lmx494/dsh-session-search

@@ -1,4 +1,4 @@
 # dsh-session-search bundle patch：把跨会话正文搜索插件插进 web profile 名册。
 - insert:
     - id: session-search
-      name: '@lmx494/dsh-session-search'
+      name: '@lmxzsa/dsh-session-search'
