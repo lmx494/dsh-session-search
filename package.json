@@ -1,6 +1,6 @@
 {
   "name": "@lmxzsa/dsh-session-search",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Cross-session body search for DeepSeek Harness: literal substring matching over every session log (Chinese single characters included), hits shown as session title + role + context snippet, and one click jumps to the session and highlights the matched line.",
   "license": "MIT",
   "type": "module",
@@ -43,7 +43,7 @@
     "node": ">=22.15"
   },
   "scripts": {
-    "test": "node test/run.mjs && node test/gate.mjs"
+    "test": "node test/run.mjs && node test/gate.mjs && node test/scope.mjs"
   },
   "files": [
     "lib/",
