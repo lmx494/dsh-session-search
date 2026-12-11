@@ -50,7 +50,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   goes through the host's `connection.admit` (falling back to `requestRejection` on
   older hosts, and to a replicated fence when the host has no `connection` service):
   unauthenticated browser requests get 401, cross-origin ones 403, and a throwing host
-  check fails closed with 503. See `lib/trust.js`.
+  check fails closed with 503. See `lib/trust.js`. (Superseded in 0.3.3: the
+  `requestRejection` fallback and the replicated fence are gone — admission now
+  requires the host's `connection.admit`. See [0.3.3] above.)
 - `engines.node` pinned to `>=22.15`, the first release carrying
   `zlib.zstdCompressSync`/`zstdDecompressSync`.
 
